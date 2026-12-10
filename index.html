@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexlora — tu tienda vende sola, 24/7</title>
+<meta name="description" content="Tienda online + asistente que responde y vende por chat las 24 horas + CRM. Pruébalo gratis 14 días, sin tarjeta.">
+<meta property="og:title" content="Nexlora — tu tienda vende sola, 24/7">
+<meta property="og:description" content="Un asistente que responde a tus clientes, muestra productos, cotiza el envío y toma el pedido. Prueba gratis 14 días.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%236d5dfc'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>N</text></svg>">
+<script>
+// ===== CONFIGURACIÓN: edita solo esto =====
+window.NX = {
+  whatsapp: "",            // tu número con indicativo, sin + ni espacios. Ej: "573001234567"
+  demoUrl: "https://lucaslaverde.github.io/nexlora-shop/",
+  precios: { emprende: "149.000", crece: "299.000" },   // COP al mes, después de la prueba
+  cuposFundadores: 10       // primeros clientes sin costo de instalación
+};
+</script>
+<style>
+:root{--bg:#f7f7fb;--card:#fff;--ink:#16161d;--mute:#5d5f6e;--line:#e6e6ef;--acc:#6d5dfc;--acc2:#22c55e;--bub:#eef0ff;--bubme:#dcf8c6;--sh:0 10px 30px rgba(20,20,40,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e0f14;--card:#171922;--ink:#f2f2f7;--mute:#a1a3b3;--line:#2a2d3a;--bub:#232744;--bubme:#1f4d33;--sh:0 10px 30px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:20px;display:flex;gap:8px;align-items:center;text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:12px;padding:13px 20px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;background:var(--acc);color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--acc) 35%,transparent)}
+.btn.sec{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.wa{background:var(--acc2)}
+.btn.sm{padding:9px 14px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 40px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{font-size:19px;color:var(--mute);margin:0 0 24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none;color:var(--mute);font-size:14px}
+.chips li::before{content:"✓ ";color:var(--acc2);font-weight:800}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+/* chat demo */
+.phone{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--sh);overflow:hidden;max-width:400px;margin-left:auto;width:100%}
+.ph-top{display:flex;gap:10px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+.ph-top b{display:block}.ph-top small{color:var(--acc2)}
+.av{width:38px;height:38px;border-radius:50%;background:#c58b5b;display:grid;place-items:center;color:#fff;font-weight:800}
+.msgs{height:360px;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:85%;padding:9px 12px;border-radius:14px;background:var(--bub);white-space:pre-line;font-size:15px}
+.m.yo{align-self:flex-end;background:var(--bubme)}
+.m .p{display:flex;gap:8px;margin-top:6px;padding:6px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.m .p span{font-size:26px}
+.sug{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px}
+.sug button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 11px;font-size:13px;cursor:pointer}
+form.in{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+form.in input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:10px 14px;font-size:15px}
+form.in button{border:0;background:var(--acc2);color:#fff;border-radius:50%;width:42px;height:42px;font-size:18px;cursor:pointer}
+.note{font-size:12px;color:var(--mute);text-align:center;padding:0 12px 12px}
+section{padding:56px 0}
+h2{font-size:clamp(26px,3.5vw,36px);margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 28px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--sh)}
+.card .ic{font-size:28px}
+.card h3{margin:8px 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mute)}
+.pain{background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 12%,var(--card)),var(--card))}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.steps .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;margin-bottom:8px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.plan{display:flex;flex-direction:column}
+.plan.top{border:2px solid var(--acc);position:relative}
+.plan.top::before{content:"El más elegido para empezar";position:absolute;top:-12px;left:20px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.price{font-size:34px;font-weight:800;margin:8px 0 0}.price small{font-size:15px;color:var(--mute);font-weight:500}
+.plan ul{padding-left:18px;color:var(--mute);flex:1}
+.free{background:var(--acc2);color:#fff;border-radius:18px;padding:22px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}
+.free h3{margin:0 0 4px;font-size:22px}.free p{margin:0;opacity:.95}
+.free .btn{background:#fff;color:#14532d;box-shadow:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mute);margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--mute);font-size:14px}
+.flt{position:fixed;right:16px;bottom:16px;z-index:9}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:32px}.phone{margin:0 auto}.grid,.plans{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.btn{width:100%;justify-content:center}header .btn,.btn.flt{width:auto}.btn.flt{padding:11px 16px;font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#"><i>N</i>Nexlora</a>
+  <a class="btn sm js-trial" href="#planes">Prueba gratis</a>
+</div></header>
+
+<main class="w">
+  <div class="hero">
+    <div>
+      <h1>Tu tienda <em>responde y vende sola</em>, incluso a las 2 de la mañana.</h1>
+      <p class="lead">Un asistente que contesta a tus clientes, les muestra tus productos con precio, cotiza el envío a su ciudad y deja el pedido listo. Tú solo confirmas y despachas.</p>
+      <div class="cta">
+        <a class="btn js-trial" href="#planes">Empezar prueba gratis de 14 días</a>
+        <a class="btn sec js-demo" href="#" target="_blank" rel="noopener">Ver la demo completa</a>
+      </div>
+      <ul class="chips"><li>Sin tarjeta</li><li>Lo configuramos por ti</li><li>Cancelas cuando quieras</li></ul>
+    </div>
+
+    <div class="phone" aria-label="Demo del asistente">
+      <div class="ph-top"><div class="av">CA</div><div><b>Café Aurora</b><small>● Asistente en línea</small></div></div>
+      <div class="msgs" id="msgs"></div>
+      <div class="sug" id="sug"></div>
+      <form class="in" id="f"><input id="t" placeholder="Escribe como si fueras un cliente…" autocomplete="off"><button aria-label="Enviar">➤</button></form>
+      <div class="note">Demo con una tienda ficticia. Pruébalo: pregunta precios, envío o haz un pedido.</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>¿Te pasa esto?</h2>
+    <p class="sub">Cada mensaje sin responder es una venta que se va a la competencia.</p>
+    <div class="grid">
+      <div class="card pain"><div class="ic">🌙</div><h3>Te escriben de noche</h3><p>Llegan mensajes cuando estás durmiendo o atendiendo, y al otro día el cliente ya compró en otro lado.</p></div>
+      <div class="card pain"><div class="ic">🔁</div><h3>Las mismas preguntas</h3><p>"¿Precio?", "¿Hacen envíos a Cali?", "¿Tienen talla M?". Respondes lo mismo cien veces al día.</p></div>
+      <div class="card pain"><div class="ic">📒</div><h3>Pedidos en el aire</h3><p>Los pedidos quedan regados entre chats, notas y capturas. Se te olvida a quién le debías respuesta.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lo que hace por ti</h2>
+    <p class="sub">Todo en un solo lugar: tienda, asistente y clientes.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">💬</div><h3>Asistente que vende</h3><p>Busca en tu catálogo, muestra fotos y precios, ofrece un reemplazo si algo está agotado y arma el pedido en el chat.</p></div>
+      <div class="card"><div class="ic">🚚</div><h3>Envío y pago claros</h3><p>Cotiza el envío según la ciudad, explica los medios de pago y te avisa para validar transferencias.</p></div>
+      <div class="card"><div class="ic">🛍️</div><h3>Tu tienda online</h3><p>Una tienda bonita con tus productos, descuentos que funcionan y un editor visual para cambiarla tú mismo.</p></div>
+      <div class="card"><div class="ic">👥</div><h3>Clientes ordenados</h3><p>Cada conversación queda en un CRM: quién preguntó, quién compró y a quién hacerle seguimiento.</p></div>
+      <div class="card"><div class="ic">🙋</div><h3>Tú tienes el control</h3><p>Si algo no lo sabe, te pasa la conversación. Puedes dejarlo automático o que solo te sugiera respuestas.</p></div>
+      <div class="card"><div class="ic">📈</div><h3>Ves qué funciona</h3><p>Ventas, productos más pedidos y carritos abandonados, para saber dónde está la plata.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cómo empezamos</h2>
+    <p class="sub">En menos de una semana ya está atendiendo a tus clientes.</p>
+    <div class="steps">
+      <div class="card"><h3>Hablamos 15 minutos</h3><p>Nos cuentas qué vendes y cómo atiendes hoy.</p></div>
+      <div class="card"><h3>Lo armamos por ti</h3><p>Subimos tus productos, precios, envíos y la forma en que hablas con tus clientes.</p></div>
+      <div class="card"><h3>14 días gratis</h3><p>Lo usas con clientes reales y ves cuántas ventas te ayuda a cerrar.</p></div>
+      <div class="card"><h3>Decides</h3><p>Si te sirve, eliges un plan. Si no, lo cancelas sin pagar nada.</p></div>
+    </div>
+  </section>
+
+  <section id="planes">
+    <h2>Planes</h2>
+    <p class="sub">Primero lo pruebas. Pagas solo si te sirve.</p>
+    <div class="free">
+      <div><h3>🎁 14 días gratis, sin tarjeta</h3><p>Te lo dejamos configurado con tus productos. <span class="js-cupos"></span></p></div>
+      <a class="btn js-trial-go" href="#">Quiero mi prueba gratis</a>
+    </div>
+    <div class="plans">
+      <div class="card plan"><h3>Emprende</h3><div class="price">$<span class="js-p1"></span> <small>COP / mes</small></div>
+        <ul><li>Tienda online con tus productos</li><li>Asistente que responde y vende 24/7</li><li>CRM de clientes y pedidos</li><li>Soporte por WhatsApp</li></ul>
+        <a class="btn sec js-trial-go" href="#">Empezar gratis</a></div>
+      <div class="card plan top"><h3>Crece</h3><div class="price">$<span class="js-p2"></span> <small>COP / mes</small></div>
+        <ul><li>Todo lo de Emprende</li><li>Avisos de pedidos por WhatsApp</li><li>Recuperar carritos abandonados</li><li>Campañas y descuentos automáticos</li><li>Ajustes mensuales del asistente</li></ul>
+        <a class="btn js-trial-go" href="#">Empezar gratis</a></div>
+      <div class="card plan"><h3>A tu medida</h3><div class="price">Hablemos</div>
+        <ul><li>Varias tiendas o sedes</li><li>Integraciones con tus sistemas</li><li>Automatizaciones con IA para tu operación</li></ul>
+        <a class="btn sec js-trial-go" href="#">Escríbenos</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿De verdad es gratis la prueba?</summary><p>Sí. Son 14 días sin tarjeta. Al final te mostramos los resultados y decides si sigues con un plan.</p></details>
+    <details><summary>¿Tengo que saber de tecnología?</summary><p>No. Nosotros configuramos todo con tu información. Tú solo nos pasas tus productos y precios.</p></details>
+    <details><summary>¿Y si el asistente no sabe responder algo?</summary><p>Te pasa la conversación a ti para que no se pierda el cliente. Con el tiempo lo ajustamos para que aprenda esas respuestas.</p></details>
+    <details><summary>¿Qué pasa con los datos de mis clientes?</summary><p>Son tuyos. Los usamos solo para atender a tus clientes y no los compartimos con nadie.</p></details>
+    <details><summary>¿Puedo cancelar?</summary><p>Cuando quieras. No hay contratos de permanencia.</p></details>
+  </section>
+</main>
+
+<footer><div class="w">© <span id="y"></span> Nexlora · Hecho en Colombia</div></footer>
+<a class="btn wa flt js-trial-go" href="#" aria-label="Escríbenos">💬 Escríbenos</a>
+
+<script>
+(() => {
+  const C = window.NX;
+  const $ = (s) => document.querySelectorAll(s);
+  document.getElementById("y").textContent = new Date().getFullYear();
+  $(".js-p1").forEach(e => e.textContent = C.precios.emprende);
+  $(".js-p2").forEach(e => e.textContent = C.precios.crece);
+  $(".js-cupos").forEach(e => e.textContent = C.cuposFundadores ? `Los primeros ${C.cuposFundadores} negocios no pagan instalación.` : "");
+  $(".js-demo").forEach(e => e.href = C.demoUrl);
+  const msg = encodeURIComponent("Hola, vi la página de Nexlora y quiero la prueba gratis de 14 días para mi negocio.");
+  const go = C.whatsapp ? `https://wa.me/${C.whatsapp}?text=${msg}` : C.demoUrl;
+  $(".js-trial-go").forEach(e => { e.href = go; e.target = "_blank"; e.rel = "noopener"; });
+
+  // ---------- mini demo del asistente (tienda ficticia) ----------
+  const P = [
+    { n: "Café de origen Huila 500 g", p: 38000, e: "☕", k: "cafe huila origen grano molido 500" },
+    { n: "Café descafeinado 250 g", p: 26000, e: "🫘", k: "descafeinado descafe 250" },
+    { n: "Prensa francesa 600 ml", p: 89000, e: "🫖", k: "prensa francesa cafetera metodo" },
+    { n: "Kit regalo: café + taza", p: 72000, e: "🎁", k: "kit regalo taza combo navidad" },
+  ];
+  const ENV = { medellin: 9000, bogota: 12000, cali: 12000, barranquilla: 15000, cartagena: 15000, bucaramanga: 13000, pereira: 11000 };
+  const $m = document.getElementById("msgs"), $s = document.getElementById("sug");
+  const norm = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const cop = (n) => "$" + n.toLocaleString("es-CO");
+  let carrito = [], paso = "";
+
+  function burbuja(texto, yo, prods) {
+    const d = document.createElement("div"); d.className = "m" + (yo ? " yo" : ""); d.textContent = texto;
+    (prods || []).forEach(p => { const x = document.createElement("div"); x.className = "p"; x.innerHTML = `<span>${p.e}</span><div><b></b><br>${cop(p.p)}</div>`; x.querySelector("b").textContent = p.n; d.appendChild(x); });
+    $m.appendChild(d); $m.scrollTop = $m.scrollHeight;
+  }
+  function sugerir(l) { $s.innerHTML = ""; l.forEach(t => { const b = document.createElement("button"); b.type = "button"; b.textContent = t; b.onclick = () => enviar(t); $s.appendChild(b); }); }
+  function buscar(t) { const w = norm(t).split(/\W+/).filter(x => x.length > 3); return P.filter(p => w.some(x => norm(p.n + " " + p.k).includes(x))); }
+
+  function pensar(t) {
+    const n = norm(t);
+    if (paso === "datos") {
+      paso = ""; const total = carrito.reduce((a, p) => a + p.p, 0);
+      sugerir(["Gracias 🙌"]);
+      return [`¡Listo! Tu pedido quedó registrado ✅\n\n${carrito.map(p => "• " + p.n).join("\n")}\nTotal productos: ${cop(total)}\n\nTe enviamos los datos de pago y en cuanto se confirme lo despachamos. (En la tienda real, al dueño le llega el pedido a su panel.)`];
+    }
+    const ciudad = Object.keys(ENV).find(c => n.includes(c));
+    if (ciudad) { sugerir(["Quiero comprar", "¿Qué me recomiendas?"]); return [`Sí enviamos a ${ciudad[0].toUpperCase() + ciudad.slice(1)} 🚚 El envío cuesta ${cop(ENV[ciudad])} y llega en 1 a 3 días hábiles. ¿Te ayudo con el pedido?`]; }
+    if (/envio|envian|domicilio|llega/.test(n)) { sugerir(["Envío a Medellín", "Envío a Bogotá", "Envío a Cali"]); return ["¡Claro! Enviamos a toda Colombia. ¿A qué ciudad sería?"]; }
+    if (/pago|pagar|nequi|transfer|tarjeta|contraentrega/.test(n)) return ["Puedes pagar por Nequi, transferencia o tarjeta. En algunas ciudades también hay pago contraentrega. ¿Te armo el pedido?"];
+    if (/comprar|pedido|lo quiero|me lo llevo|quiero (el|la|uno|una)/.test(n)) {
+      if (!carrito.length) { const r = buscar(t); carrito = r.length ? [r[0]] : [P[0]]; }
+      paso = "datos"; sugerir(["Ana Gómez, Calle 10 #43-20, Medellín, 3001234567"]);
+      return [`¡Perfecto! Te separo: ${carrito.map(p => p.n).join(", ")}.\nPara el envío, pásame tu nombre, dirección, ciudad y celular 📦`];
+    }
+    if (/recomienda|regalo|navidad|cumple/.test(n)) { carrito = [P[3]]; sugerir(["Lo quiero", "Envío a Bogotá"]); return [{ t: "Para regalo, este es el favorito de nuestros clientes 🎁", prods: [P[3]] }]; }
+    const r = buscar(t);
+    if (r.length) { carrito = [r[0]]; sugerir(["Lo quiero", "¿Hacen envíos?", "¿Cómo pago?"]); return [{ t: r.length > 1 ? "Mira lo que tenemos 👇" : "¡Sí lo tenemos! 👇", prods: r }]; }
+    if (/precio|cuanto|vale|cuesta/.test(n)) { sugerir(["Café de origen", "Prensa francesa", "Kit regalo"]); return [{ t: "Con gusto 😊 Estos son nuestros productos:", prods: P }]; }
+    if (/gracias|listo|ok|perfecto/.test(n)) { sugerir(["Ver productos y precios"]); return ["¡Con gusto! Aquí estoy cuando me necesites 😊"]; }
+    if (/hola|buenas|buenos|info/.test(n)) { sugerir(["¿Qué precio tiene el café?", "¿Hacen envíos?", "Busco un regalo"]); return ["¡Hola! Bienvenido a Café Aurora ☕ ¿Buscas algo para ti o para regalar?"]; }
+    sugerir(["Ver productos y precios", "¿Hacen envíos?"]);
+    return ["Esa no la sé todavía 🙈 Ya le paso tu mensaje a una persona del equipo para que te responda. Mientras tanto, ¿te muestro los productos?"];
+  }
+  function enviar(t) {
+    t = String(t).trim(); if (!t) return;
+    burbuja(t, true); $s.innerHTML = "";
+    const typing = document.createElement("div"); typing.className = "m"; typing.textContent = "escribiendo…"; $m.appendChild(typing); $m.scrollTop = $m.scrollHeight;
+    setTimeout(() => { typing.remove(); pensar(t).forEach(r => typeof r === "string" ? burbuja(r) : burbuja(r.t, false, r.prods)); }, 650);
+  }
+  document.getElementById("f").addEventListener("submit", (e) => { e.preventDefault(); const i = document.getElementById("t"); enviar(i.value); i.value = ""; });
+  burbuja("¡Hola! Soy el asistente de Café Aurora ☕ Te ayudo a elegir, te digo cuánto cuesta el envío y te dejo el pedido listo. ¿Qué buscas?");
+  sugerir(["¿Qué precio tiene el café?", "¿Hacen envíos a Cali?", "Busco un regalo"]);
+})();
+</script>
+</body>
+</html>
