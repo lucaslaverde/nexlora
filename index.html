@@ -79,6 +79,13 @@ h2{font-size:clamp(26px,3.5vw,36px);margin:0 0 10px;letter-spacing:-.01em}
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:700}
 details p{color:var(--mute);margin:8px 0 0}
+.d3{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.d3 a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--sh);transition:transform .2s}
+.d3 a:hover{transform:translateY(-3px)}
+.d3 img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#e6e2dc}
+.d3 div{padding:18px 20px 20px}.d3 h3{margin:0 0 6px;font-size:19px}.d3 p{margin:0;color:var(--mute)}
+.d3 .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--acc);margin-bottom:6px}
+@media (max-width:860px){.d3{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--mute);font-size:14px}
 .flt{position:fixed;right:16px;bottom:16px;z-index:9}
 @media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:32px}.phone{margin:0 auto}.grid,.plans{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
@@ -144,6 +151,18 @@ footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--mute);fo
       <div class="card"><h3>14 días gratis</h3><p>Lo usas con clientes reales y ves cuántas ventas te ayuda a cerrar.</p></div>
       <div class="card"><h3>Decides</h3><p>Si te sirve, eliges un plan. Si no, lo cancelas sin pagar nada.</p></div>
     </div>
+  </section>
+
+  <section id="webs-3d">
+    <h2>Webs en 3D para constructoras e inmobiliarias</h2>
+    <p class="sub">Tu proyecto modelado en 3D: el cliente gira la torre, elige el piso, ve precio y disponibilidad, y recorre el apartamento por dentro desde el celular.</p>
+    <div class="d3">
+      <a href="demos/torre3d/" target="_blank" rel="noopener"><img style="object-position:center 30%" src="demos/torre3d/portada.jpg" alt="Torre residencial de 26 pisos en 3D" loading="lazy">
+        <div><span class="tag">Demo · Torre de 26 pisos</span><h3>Elige tu piso en 3D</h3><p>Pasas el mouse y se ilumina cada piso con área, precio y estado. Un clic y entras a la maqueta del apartamento, cuarto por cuarto.</p></div></a>
+      <a href="demos/lago3d/" target="_blank" rel="noopener"><img src="demos/lago3d/portada.jpg" alt="Casa moderna junto a un lago en 3D" loading="lazy">
+        <div><span class="tag">Demo · Casa campestre</span><h3>Recorrido por dentro</h3><p>Lago con reflejo real y un farol que te lleva adentro: con el scroll recorres hall, sala, cocina y estudio.</p></div></a>
+    </div>
+    <p class="sub" style="margin:18px 0 0;font-size:14px">Demos con datos de ejemplo. Lo hacemos con los planos y precios reales de tu proyecto.</p>
   </section>
 
   <section id="planes">
